@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Admit Card — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Admit Card Download | Window status: Closed (obviously)</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Admit Card Portal</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html" class="active">Admit Card</a><a href="result.html">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>🎫 Download Admit Card</h2>
+    <div class="roast-banner">Admit card coming soon. Exam? Also coming soon. Which one first? Nobody knows.</div>
+    <div class="form-group"><label>Application Number</label><input placeholder="NTA2026XXXXXX"></div>
+    <div class="form-group"><label>Date of Birth</label><input type="date"></div>
+    <button class="btn" onclick="downloadAdmit()" style="width:100%">Download Admit Card</button>
+    <div id="admitMsg" style="margin-top:16px;"></div>
+  </div>
+  <div class="card">
+    <h2>📌 Important Instructions</h2>
+    <ol>
+      <li>Carry a printed copy of your admit card. (Which you don't have.)</li>
+      <li>Reach center 2 hours early. (Center is 300 km away.)</li>
+      <li>Don't bring electronic devices. (Bring patience instead.)</li>
+      <li>If admit card doesn't download, it's your fault. Obviously.</li>
+    </ol>
+    <div class="roast-banner">Admit card download window: opened at 2 AM, closed at 2:01 AM. You were sleeping. Your fault.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { roast, fakeLoader } from "./app.js";
+window.downloadAdmit=function(){
+  const stop=fakeLoader("Downloading admit card... (like NTA results, forever)");
+  setTimeout(()=>{
+    stop();
+    roast("Admit card download failed. Reason: 'Window closed.' Time: 'Just now.' NTA says: 'Try next year.'");
+    document.getElementById("admitMsg").innerHTML='<div class="roast-banner">Error 404: Admit Card Not Found. Your exam? Also not found.</div>';
+  },2500);
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Objection — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Objection Window | Where objections go to die</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Objection Portal</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html" class="active">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>📝 File Objection</h2>
+    <div class="roast-banner">Objection window open for 2 minutes. You were in the bathroom. Your fault.</div>
+    <div class="form-group"><label>Question Number</label><input id="qno" placeholder="e.g. 42"></div>
+    <div class="form-group"><label>Your Objection</label><textarea id="obj" rows="4" placeholder="Explain why NTA is wrong (they won't read it)"></textarea></div>
+    <button class="btn btn-danger" onclick="fileObjection()" style="width:100%">Submit Objection</button>
+    <div id="objMsg" style="margin-top:16px;"></div>
+  </div>
+  <div class="card">
+    <h2>📊 Objection Statistics</h2>
+    <table>
+      <tr><th>Objections Filed</th><td>12,00,000</td></tr>
+      <tr><th>Objections Read</th><td><span class="pill pill-red">0</span></td></tr>
+      <tr><th>Objections Accepted</th><td><span class="pill pill-red">0</span></td></tr>
+      <tr><th>Objections Ignored</th><td><span class="pill pill-green">12,00,000</span></td></tr>
+    </table>
+    <div class="roast-banner">We accept objections. We just don't act on them.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { roast, fakeLoader } from "./app.js";
+window.fileObjection=function(){
+  const stop=fakeLoader("Submitting objection... (sending to /dev/null)");
+  setTimeout(()=>{
+    stop();
+    roast("Objection submitted successfully. Status: 'We are looking into it' (forever).");
+    document.getElementById("objMsg").innerHTML='<div class="roast-banner">Objection received. It has been forwarded to the department of "We don\'t care."</div>';
+  },2000);
+};
+</script>
+</body>
+</html>

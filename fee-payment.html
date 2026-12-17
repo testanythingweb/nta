@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Fee Payment — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Fee Payment | Refund policy: LOL</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Fee Payment Portal</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>💳 Pay Exam Fee</h2>
+    <div class="roast-banner">Pay ₹1000. Exam cancelled? No refund. Pay again. Exam cancelled again? No refund again.</div>
+    <table>
+      <tr><th>Exam Fee</th><td>₹1,000</td></tr>
+      <tr><th>Processing Fee</th><td>₹100</td></tr>
+      <tr><th>Convenience Fee</th><td>₹100</td></tr>
+      <tr><th>NTA Convenience Fee</th><td>₹100</td></tr>
+      <tr><th>Emotional Damage Fee</th><td>₹100</td></tr>
+      <tr><th><strong>Total</strong></th><td><strong>₹1,400</strong></td></tr>
+    </table>
+    <button class="btn btn-gold" onclick="payFee()" style="width:100%">Pay Now</button>
+    <div id="feeMsg" style="margin-top:16px;"></div>
+  </div>
+  <div class="card">
+    <h2>💰 Refund Policy (Official Parody)</h2>
+    <ul>
+      <li>Exam cancelled? <strong>No refund.</strong></li>
+      <li>Exam postponed? <strong>No refund.</strong></li>
+      <li>Server crashed? <strong>No refund.</strong></li>
+      <li>You died? <strong>No refund.</strong></li>
+      <li>You asked for refund? <strong>No refund.</strong></li>
+    </ul>
+    <div class="roast-banner">We take your money. We don't take responsibility.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { roast, fakeLoader } from "./app.js";
+window.payFee=function(){
+  const stop=fakeLoader("Processing payment... (your money is being transferred to NTA's 'We Don't Care' fund)");
+  setTimeout(()=>{
+    stop();
+    roast("Payment successful! ₹1,400 deducted. Exam cancelled. Refund: LOL.");
+    document.getElementById("feeMsg").innerHTML='<div class="roast-banner">Payment received. Your exam has been postponed. Refund: not applicable. Sanity: not applicable.</div>';
+  },2500);
+};
+</script>
+</body>
+</html>

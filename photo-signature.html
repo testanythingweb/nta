@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Photo & Signature — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Photo Upload | Rejected 47 times (minimum)</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Photo & Signature Upload</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>📷 Upload Photo & Signature</h2>
+    <div class="roast-banner">Upload a photo. We'll reject it. Then reject the re-upload. Then reject the re-re-upload.</div>
+    <div class="form-group"><label>Photo (2x2 inch, white background, no glasses, no smile, no soul)</label><input type="file" id="photo"></div>
+    <div class="form-group"><label>Signature (black ink, white background, must look like you're crying)</label><input type="file" id="sig"></div>
+    <button class="btn" onclick="uploadPhoto()" style="width:100%">Upload</button>
+    <div id="photoMsg" style="margin-top:16px;"></div>
+  </div>
+  <div class="card">
+    <h2>📋 Photo Rejection Reasons (Official Parody)</h2>
+    <ul>
+      <li>Background not white enough (it was white)</li>
+      <li>Face not clear (it was a passport photo)</li>
+      <li>Signature too big (it was 2 cm)</li>
+      <li>Signature too small (it was 2 cm)</li>
+      <li>Photo too old (it was taken yesterday)</li>
+      <li>Photo too new (it was taken yesterday)</li>
+      <li>You blinked (you didn't)</li>
+      <li>NTA's mood (the real reason)</li>
+    </ul>
+    <div class="roast-banner">Your photo will be rejected 47 times. Then accepted. Then rejected again. Then accepted. Then exam cancelled.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { roast, fakeLoader } from "./app.js";
+window.uploadPhoto=function(){
+  const stop=fakeLoader("Uploading... (checking if your face is symmetric enough)");
+  setTimeout(()=>{
+    stop();
+    roast("Photo rejected. Reason: 'Background not white enough.' (It was white. NTA says: 'technical glitch.').");
+    document.getElementById("photoMsg").innerHTML='<div class="roast-banner">Error 422: Photo rejected. Please re-upload. And re-upload. And re-upload.</div>';
+  },2500);
+};
+</script>
+</body>
+</html>

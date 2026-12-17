@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Result — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Result Portal | Status: Soon™</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Result Declaration Portal</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html" class="active">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>📊 Check Result</h2>
+    <div class="roast-banner">Result coming soon. "Soon" = 4 years.</div>
+    <div class="form-group"><label>Application Number</label><input id="resApp" placeholder="NTA2026XXXXXX"></div>
+    <button class="btn btn-gold" onclick="checkResult()" style="width:100%">Check Result</button>
+    <div id="resMsg" style="margin-top:16px;"></div>
+  </div>
+  <div class="card">
+    <h2>📈 Result Statistics (Official Parody)</h2>
+    <table>
+      <tr><th>Metric</th><th>Value</th></tr>
+      <tr><td>Results declared on time</td><td><span class="pill pill-red">0%</span></td></tr>
+      <tr><td>Students satisfied</td><td><span class="pill pill-red">0.0001%</span></td></tr>
+      <tr><td>Answer keys revised</td><td><span class="pill pill-gold">More than questions</span></td></tr>
+      <tr><td>"Technical glitch" mentions</td><td><span class="pill pill-blue">∞</span></td></tr>
+    </table>
+    <div class="roast-banner">We don't declare results. We declare excuses.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { roast, fakeLoader } from "./app.js";
+window.checkResult=function(){
+  const stop=fakeLoader("Fetching result... (checking server... server dead... rebooting... dead again...)");
+  setTimeout(()=>{
+    stop();
+    roast("Result not found. Reason: 'Coming soon.' ETA: 'Soon.' Exact date: 'Soon after soon.'");
+    document.getElementById("resMsg").innerHTML='<div class="roast-banner">Error 404: Result Not Found. Your sanity? Also not found.</div>';
+  },3000);
+};
+</script>
+</body>
+</html>

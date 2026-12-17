@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Register — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Registration | Terms apply (which you won't read)</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>New Candidate Registration</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html" class="active">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>📝 New Registration</h2>
+    <div class="roast-banner">Register in 2 minutes. Get disappointed for 2 years.</div>
+    <form id="regForm">
+      <div class="form-group"><label>Full Name</label><input id="name" required></div>
+      <div class="form-group"><label>Email</label><input id="email" type="email" required></div>
+      <div class="form-group"><label>Password</label><input id="password" type="password" required></div>
+      <div class="form-group"><label>Select Exam</label><select id="exam">
+        <option>JEE Main (Postponed)</option><option>NEET (Date: "Soon")</option>
+        <option>CUET (Coming soon since 2021)</option><option>UGC NET (Every month, LOL)</option>
+      </select></div>
+      <div class="form-group"><label><input type="checkbox" id="terms" required> I accept all terms and conditions (which I have not read, and which NTA can change anytime).</label></div>
+      <button class="btn btn-gold" type="submit" style="width:100%">Register</button>
+    </form>
+    <div class="roast-banner">By registering, you agree that your exam may be postponed, cancelled, or replaced with a "technical glitch." No refunds of time or sanity.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { auth } from "./firebase.js";
+import { createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import { roast, fakeLoader } from "./app.js";
+document.getElementById("regForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const email=document.getElementById("email").value.trim();
+  const pass=document.getElementById("password").value;
+  const stop=fakeLoader("Registering... (your future disappointment is being prepared)");
+  try{
+    await createUserWithEmailAndPassword(auth,email,pass);
+    stop(); roast("Registered! Check your email (which will never arrive).");
+    setTimeout(()=>location.href="login.html",1500);
+  }catch(err){
+    stop(); roast("Registration failed: "+err.code+". NTA says: 'try again after 4 years.'");
+  }
+});
+</script>
+</body>
+</html>

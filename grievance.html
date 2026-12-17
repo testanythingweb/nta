@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Grievance — NTA</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Grievance Portal | Where grievances go to die</span></div>
+<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Grievance Redressal Portal</p></div></header>
+<nav class="nta-nav">
+  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
+  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
+  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
+  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+  <div class="card center-box">
+    <h2>📨 File Grievance</h2>
+    <div class="roast-banner">Grievance portal open. Response time: never.</div>
+    <div class="form-group"><label>Your Grievance</label><textarea rows="4" placeholder="Explain your problem (NTA won't read it)"></textarea></div>
+    <button class="btn btn-danger" onclick="fileGrievance()" style="width:100%">Submit Grievance</button>
+    <div id="grvMsg" style="margin-top:16px;"></div>
+  </div>
+  <div class="card">
+    <h2>📊 Grievance Statistics</h2>
+    <table>
+      <tr><th>Grievances Filed</th><td>50,00,000</td></tr>
+      <tr><th>Grievances Read</th><td><span class="pill pill-red">0</span></td></tr>
+      <tr><th>Grievances Resolved</th><td><span class="pill pill-red">0</span></td></tr>
+      <tr><th>Grievances Ignored</th><td><span class="pill pill-green">50,00,000</span></td></tr>
+      <tr><th>Average Response Time</th><td><span class="pill pill-gold">4 years (and counting)</span></td></tr>
+    </table>
+    <div class="roast-banner">We take your grievance. We don't take action.</div>
+  </div>
+</div>
+<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+<script type="module">
+import { roast, fakeLoader } from "./app.js";
+window.fileGrievance=function(){
+  const stop=fakeLoader("Submitting grievance... (forwarding to /dev/null)");
+  setTimeout(()=>{
+    stop();
+    roast("Grievance submitted. Status: 'We are looking into it' (forever).");
+    document.getElementById("grvMsg").innerHTML='<div class="roast-banner">Grievance received. It has been forwarded to the department of "We don\'t care."</div>';
+  },2000);
+};
+</script>
+</body>
+</html>
