@@ -3,49 +3,49 @@
 
   <!-- Core Pages -->
   <url>
-    <loc>https://nta-steel.vercel.app/</loc>
+    <loc>https://nta.theworkpc.com/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/exams</loc>
+    <loc>https://nta.theworkpc.com/exams</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/notices</loc>
+    <loc>https://nta.theworkpc.com/notices</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/prepare</loc>
+    <loc>https://nta.theworkpc.com/prepare</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/downloads</loc>
+    <loc>https://nta.theworkpc.com/downloads</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/documents</loc>
+    <loc>https://nta.theworkpc.com/documents</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/help</loc>
+    <loc>https://nta.theworkpc.com/help</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/faq</loc>
+    <loc>https://nta.theworkpc.com/faq</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -53,31 +53,31 @@
 
   <!-- Exams -->
   <url>
-    <loc>https://nta-steel.vercel.app/exams-neet</loc>
+    <loc>https://nta.theworkpc.com/exams-neet</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/exams-jee</loc>
+    <loc>https://nta.theworkpc.com/exams-jee</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/exams-cuet</loc>
+    <loc>https://nta.theworkpc.com/exams-cuet</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/exams-ugc-net</loc>
+    <loc>https://nta.theworkpc.com/exams-ugc-net</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/exams-csir-net</loc>
+    <loc>https://nta.theworkpc.com/exams-csir-net</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -85,85 +85,85 @@
 
   <!-- Auth & Candidate Services -->
   <url>
-    <loc>https://nta-steel.vercel.app/login</loc>
+    <loc>https://nta.theworkpc.com/login</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/register</loc>
+    <loc>https://nta.theworkpc.com/register</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/dashboard</loc>
+    <loc>https://nta.theworkpc.com/dashboard</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/admit-card</loc>
+    <loc>https://nta.theworkpc.com/admit-card</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/result</loc>
+    <loc>https://nta.theworkpc.com/result</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/answer-key</loc>
+    <loc>https://nta.theworkpc.com/answer-key</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/objection</loc>
+    <loc>https://nta.theworkpc.com/objection</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/exam-schedule</loc>
+    <loc>https://nta.theworkpc.com/exam-schedule</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/syllabus</loc>
+    <loc>https://nta.theworkpc.com/syllabus</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/center-allocation</loc>
+    <loc>https://nta.theworkpc.com/center-allocation</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/photo-signature</loc>
+    <loc>https://nta.theworkpc.com/photo-signature</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/fee-payment</loc>
+    <loc>https://nta.theworkpc.com/fee-payment</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/grievance</loc>
+    <loc>https://nta.theworkpc.com/grievance</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/grievance-track</loc>
+    <loc>https://nta.theworkpc.com/grievance-track</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -171,13 +171,13 @@
 
   <!-- Contact & Support -->
   <url>
-    <loc>https://nta-steel.vercel.app/contact</loc>
+    <loc>https://nta.theworkpc.com/contact</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/feedback</loc>
+    <loc>https://nta.theworkpc.com/feedback</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -185,43 +185,43 @@
 
   <!-- About & Transparency -->
   <url>
-    <loc>https://nta-steel.vercel.app/about</loc>
+    <loc>https://nta.theworkpc.com/about</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/governing-body</loc>
+    <loc>https://nta.theworkpc.com/governing-body</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/how-nta-works</loc>
+    <loc>https://nta.theworkpc.com/how-nta-works</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/candidate-charter</loc>
+    <loc>https://nta.theworkpc.com/candidate-charter</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/careers</loc>
+    <loc>https://nta.theworkpc.com/careers</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/rti</loc>
+    <loc>https://nta.theworkpc.com/rti</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/tenders</loc>
+    <loc>https://nta.theworkpc.com/tenders</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
@@ -229,25 +229,25 @@
 
   <!-- Policies -->
   <url>
-    <loc>https://nta-steel.vercel.app/terms</loc>
+    <loc>https://nta.theworkpc.com/terms</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/privacy</loc>
+    <loc>https://nta.theworkpc.com/privacy</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/accessibility</loc>
+    <loc>https://nta.theworkpc.com/accessibility</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://nta-steel.vercel.app/sitemap</loc>
+    <loc>https://nta.theworkpc.com/sitemap</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
