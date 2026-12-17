@@ -1,78 +1,181 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NTA — National Timepass Agency (Official Parody)</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>National Testing Agency — National Timepass Agency (Parody)</title>
+  <meta name="description" content="NTA candidate home — parody edition. Real design, fake promises." />
+  <meta name="theme-color" content="#132A43" />
+
+  <!-- Logo (gov.in) -->
+  <link rel="icon" href="https://nta.gov.in/assets/logo/NTA_Logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="https://nta.gov.in/assets/logo/NTA_Logo.png" />
+
+  <!-- Fonts (ac.in) -->
+  <link rel="stylesheet" href="https://nta.ac.in/css/theme-fonts.css" />
+
+  <!-- Real NTA Design System CSS (gov.in) -->
+  <link rel="stylesheet" crossorigin href="https://nta.gov.in/assets/index-yQNWzWlr.css" />
 </head>
 <body>
-<div class="gov-bar">
-  <span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span>
-  <span>Skip to main content | Screen Reader | A- A A+</span>
-</div>
-<header class="nta-header">
-  <div class="nta-logo">NTA</div>
-  <div class="nta-title"><h1>National Timepass Agency</h1><p>Formerly National Testing Agency — Now Nobody Trusts Anything</p></div>
-</header>
-<nav class="nta-nav">
-  <a href="index.html" class="active">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
-  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
-  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
-</nav>
-<div class="ticker"><span>🚨 BREAKING: Answer key leaked? No, it's a "transparency feature." • Exam postponed? "Surprise difficulty level." • Server crashed at 9:59 AM? "Technical glitch, very natural." • Result coming soon (since 2019). • Helpline busy. Please hold for 4 years.</span></div>
-<div class="container">
-  <div class="card">
-    <h2>Welcome to NTA — Non Trustable Agency</h2>
-    <p><strong>Tagline:</strong> "We don't test your knowledge. We test your patience."</p>
-    <div class="roast-banner">Official website. Officially useless. Please proceed with low expectations.</div>
-    <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
-      <a class="btn" href="login.html">Candidate Login</a>
-      <a class="btn btn-gold" href="register.html">New Registration</a>
-      <a class="btn btn-ghost" href="result.html">Check Result (LOL)</a>
+  <div id="root" data-page="/">
+
+    <!-- ===== GOV BAR ===== -->
+    <header class="nta-site-top">
+      <div class="nta-gov-bar">
+        <div class="nta-container nta-gov-bar__inner">
+          <p class="nta-gov-bar__id">
+            <span class="nta-gov-bar__country" aria-hidden="true">IN</span>
+            <span lang="hi">भारत सरकार</span>
+            <span class="nta-gov-bar__muted" aria-hidden="true">·</span>
+            <span lang="en">Government of India (Parody)</span>
+          </p>
+          <div class="nta-gov-bar__controls">
+            <div class="nta-gov-bar__links">
+              <a class="nta-gov-bar__link" href="/register">Register</a>
+              <a class="nta-gov-bar__link" href="/login">Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== HEADER ===== -->
+      <div class="nta-header">
+        <div class="nta-container nta-header__inner">
+          <a class="nta-brand" href="/" aria-label="National Testing Agency - home">
+            <img class="nta-brand__logo" src="https://nta.gov.in/assets/logo/NTA_Logo.png" alt="" width="395" height="380" />
+            <span class="nta-brand__text">
+              <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+              <span class="nta-brand__name" lang="en">National Testing Agency</span>
+              <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+            </span>
+          </a>
+          <div class="nta-search-wrap nta-header__search">
+            <form class="nta-search" role="search" action="/documents/">
+              <label class="nta-sr-only" for="site-q">Search notices, results and documents</label>
+              <span class="nta-search__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="nta-icon"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg>
+              </span>
+              <input class="nta-search__input" id="site-q" type="search" placeholder="Search notices, results, documents (or excuses)" name="q" />
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== NAV (clean URLs) ===== -->
+      <nav class="nta-nav" aria-label="Main">
+        <div class="nta-container">
+          <ul class="nta-nav__list">
+            <li><a class="nta-nav__link" href="/" aria-current="page">Home</a></li>
+            <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+            <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+            <li><a class="nta-nav__link" href="/login">Login</a></li>
+            <li><a class="nta-nav__link" href="/register">Register</a></li>
+            <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+            <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+            <li><a class="nta-nav__link" href="/result">Result</a></li>
+            <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+            <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+            <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== ROAST TICKER ===== -->
+    <div style="background:#B42318;color:#fff;padding:7px 0;overflow:hidden;white-space:nowrap;font-size:13px;font-weight:700;">
+      <marquee>🚨 NTA = National Timepass Agency • Answer key leaked? "Transparency feature." • Exam postponed? "Surprise difficulty." • Result "coming soon" since 2019 • Helpline busy. Please hold for 4 years. 🚨</marquee>
     </div>
+
+    <!-- ===== HERO (real NTA classes + roast) ===== -->
+    <main id="main" class="nta-main" tabindex="-1">
+      <section class="nta-hero nta-hero--split">
+        <div class="nta-container nta-hero__content">
+          <div class="nta-hero__grid">
+            <div class="nta-hero__panel">
+              <h1 class="nta-hero__panel-title">Which exam are you here for?</h1>
+              <p class="nta-hero__panel-label">Choose your exam — all dates "subject to mood swings"</p>
+              <div class="nta-chips">
+                <button class="nta-chip" data-href="/exams/neet">NEET (UG)</button>
+                <button class="nta-chip" data-href="/exams/jee">JEE (Main)</button>
+                <button class="nta-chip" data-href="/exams/cuet">CUET (UG)</button>
+                <button class="nta-chip" data-href="/exams/ugc-net">UGC-NET</button>
+                <button class="nta-chip" data-href="/exams/csir-net">CSIR-UGC NET</button>
+              </div>
+              <div class="nta-hero__panel-actions">
+                <a class="nta-btn nta-btn--primary" href="/exams/neet">Continue (into disappointment)</a>
+              </div>
+            </div>
+
+            <!-- Real carousel image (gov.in) -->
+            <div class="nta-hero__carousel-wrapper">
+              <div class="nta-hero-carousel">
+                <div class="nta-hero-carousel__stage">
+                  <div class="nta-hero-carousel__slides">
+                    <div class="nta-hero-carousel__slide is-active">
+                      <img src="https://nta.gov.in/assets/carousel/student_1.png" alt="Empowering Every Aspirant Across India" class="nta-hero-carousel__img" />
+                    </div>
+                  </div>
+                  <div class="nta-hero-carousel__body">
+                    <h2 class="nta-hero-carousel__headline">Empowering Every Aspirant Across India</h2>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ROAST CARDS (official style) ===== -->
+      <div class="nta-band nta-band--compact">
+        <div class="nta-container">
+          <div class="nta-card" style="border-left:4px solid #E0871E;">
+            <h2 class="nta-heading-l">What's open right now</h2>
+            <p class="nta-caption">Har window apni date ke saath — par date kabhi bhi badal sakti hai, bina notice ke.</p>
+            <div class="nta-grid nta-grid--3" style="margin-top:16px;">
+              <div class="nta-card">
+                <h3 class="nta-card__title">Registration</h3>
+                <p class="nta-card__body">Open now. Will close at 11:59 PM. Server will crash at 11:58 PM.</p>
+              </div>
+              <div class="nta-card">
+                <h3 class="nta-card__title">Admit Card</h3>
+                <p class="nta-card__body">Coming soon. Exam also coming soon. Order unknown.</p>
+              </div>
+              <div class="nta-card">
+                <h3 class="nta-card__title">Result</h3>
+                <p class="nta-card__body">Coming soon (since 2019). "Soon" is relative. Very relative.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Old ac.in slider as roast banner -->
+          <div class="nta-card" style="margin-top:16px;">
+            <h2 class="nta-heading-l">Old NTA Memories</h2>
+            <img src="https://nta.ac.in/img/slider3.png" alt="Old NTA slider" style="max-width:100%;border-radius:8px;" />
+            <p class="nta-caption">Purani website se — jab exam postpone karna simpler tha.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="nta-footer">
+      <div class="nta-container">
+        <div class="nta-footer__meta">
+          <p class="nta-footer__owner">
+            Content on this website is published and managed by the National Testing Agency, Ministry of Education, Government of India.
+            <em>(Parody: actually managed by students still waiting for results.)</em>
+          </p>
+          <ul class="nta-footer__std">
+            <li>WCAG 2.1 AA</li>
+            <li>GIGW 3.0</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </div>
-  <div class="grid-3">
-    <div class="stat"><div class="num">0</div><div class="lbl">Results Delivered On Time</div></div>
-    <div class="stat"><div class="num">∞</div><div class="lbl">Technical Glitches</div></div>
-    <div class="stat"><div class="num">2019</div><div class="lbl">"Coming Soon" Since</div></div>
-  </div>
-  <div class="card">
-    <h2>📢 Latest Notifications</h2>
-    <table>
-      <tr><th>Date</th><th>Notification</th><th>Status</th></tr>
-      <tr><td>24 Jan</td><td>JEE Main Exam</td><td><span class="pill pill-red">Postponed to 25 Jan</span></td></tr>
-      <tr><td>25 Jan</td><td>JEE Main (again)</td><td><span class="pill pill-red">Postponed to "soon"</span></td></tr>
-      <tr><td>05 May</td><td>NEET Exam</td><td><span class="pill pill-gold">Date announced. Date cancelled.</span></td></tr>
-      <tr><td>June</td><td>CUET</td><td><span class="pill pill-gold">"Coming soon" (since 2021)</span></td></tr>
-      <tr><td>Every month</td><td>UGC NET</td><td><span class="pill pill-red">"Haha no"</span></td></tr>
-    </table>
-    <div class="roast-banner">Dates subject to change based on NTA's mood, astrology, and server feelings.</div>
-  </div>
-  <div class="card">
-    <h2>🎯 Our Services</h2>
-    <div class="grid-2">
-      <div><h3>1. Answer Key Distribution</h3><p>Free answer keys! <em>(Correct answers sold separately.)</em></p></div>
-      <div><h3>2. Grace Marks Policy</h3><p>"Beta, sabko marks milenge. Except you."</p></div>
-      <div><h3>3. Server Load Testing</h3><p>We crash servers so you can practice patience.</p></div>
-      <div><h3>4. Psychological Counseling</h3><p>Available 24/7 — via the comment section.</p></div>
-    </div>
-    <div class="roast-banner">We don't conduct exams. We conduct experiments on your mental health.</div>
-  </div>
-  <div class="card">
-    <h2>⭐ Testimonials</h2>
-    <p>“I studied for 2 years. NTA changed the syllabus in 2 minutes.” — <em>Every Student Ever</em></p>
-    <p>“I got 99 percentile. NTA got 0 credibility.” — <em>Topper, probably</em></p>
-    <p>“The only thing NTA tests is your mental stability.” — <em>Anonymous</em></p>
-    <div class="roast-banner">Real pain. Real stories. Real NTA.</div>
-  </div>
-</div>
-<footer class="nta-footer">
-  <p>© 2026 NTA — <strong>No Trust Anymore</strong> | National Trauma Agency</p>
-  <p>Made with 💔 by students still waiting for results, admit cards, answer keys, and will to live.</p>
-  <p><a href="contact.html">Contact</a> | <a href="objection.html">Objections (will be ignored)</a> | <a href="result.html">Results (soon™)</a></p>
-</footer>
-<script type="module" src="app.js"></script>
+
+  <!-- Real NTA JS (gov.in) -->
+  <script type="module" crossorigin src="https://nta.gov.in/assets/index-0sSUEarW.js"></script>
 </body>
 </html>
