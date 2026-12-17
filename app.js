@@ -1,9 +1,9 @@
+// ===== NTA Parody Shared JS =====
 export function roast(msg){
   const b=document.createElement("div");
   b.className="roast-banner";
   b.textContent=msg;
   document.body.prepend(b);
-  window.scrollTo({top:0,behavior:"smooth"});
   setTimeout(()=>b.remove(),7000);
 }
 export function fakeLoader(text="Loading... (like NTA results, forever)"){
@@ -26,3 +26,17 @@ export const NTA_JOKES=[
   "We don't test knowledge. We test tolerance."
 ];
 export function randomJoke(){return NTA_JOKES[Math.floor(Math.random()*NTA_JOKES.length)]}
+
+export function highlightNav(){
+  const path=location.pathname.replace(/\/$/,"")||"/";
+  document.querySelectorAll(".nta-nav__link").forEach(a=>{
+    const href=a.getAttribute("href");
+    if(href && (href===path || href===path+".html")) a.setAttribute("aria-current","page");
+  });
+}
+export function initCarousel(selector=".nta-hero-carousel__img", images=[]){
+  const img=document.querySelector(selector);
+  if(!img||!images.length) return;
+  let i=0;
+  setInterval(()=>{i=(i+1)%images.length; img.src=`/image/${images[i]}`;},3500);
+}

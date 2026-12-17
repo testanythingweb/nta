@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track Grievance — NTA (National Timepass Agency)</title>
+  <meta name="description" content="NTA grievance tracking — status: 'We are looking into it' (forever)." />
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
+  </div>
+</div>
+
+<header class="nta-header">
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
+  </div>
+</header>
+
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login">Login</a></li>
+      <li><a class="nta-nav__link" href="/register">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="nta-ticker">
+  <span>🚨 Track your grievance! Status: "Received." Then "Looking into it." Then "Looking into it." Forever. 🚨</span>
+</div>
+
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/grievance">Grievance</a></li><li aria-current="page">Track</li></ol></nav>
+    <h1 class="nta-page-header__title">Track Your Grievance</h1>
+    <div class="nta-page-header__lede">Enter your Grievance ID and watch it go nowhere.</div>
+  </div>
+</header>
+
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">🔍 Track Grievance by ID</h2>
+      <div class="roast-banner">Status always shows "We are looking into it." We just don't say what year.</div>
+
+      <div class="form-group">
+        <label>Grievance ID</label>
+        <input id="grvId" placeholder="e.g. NTA-GRV-2026-XXXXXX" />
+      </div>
+      <button class="nta-btn nta-btn--primary" onclick="trackGrievance()" style="width:100%">Track Grievance</button>
+      <div id="trackMsg" style="margin-top:16px;"></div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">📊 Possible Statuses (Official Parody)</h2>
+      <div class="nta-table-wrap">
+        <table class="nta-table">
+          <thead><tr><th>Status</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Received</td><td>We got it. We won't read it.</td></tr>
+            <tr><td>In Progress</td><td>We're looking into it. (We're not.)</td></tr>
+            <tr><td>Under Review</td><td>We forgot it.</td></tr>
+            <tr><td>Resolved</td><td><span class="pill pill-red">Never happens</span></td></tr>
+            <tr><td>Closed</td><td>We closed it without reading.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="roast-red">Your grievance is in good hands. NTA's hands. Which is the problem.</div>
+    </div>
+  </div>
+</main>
+
+<footer class="nta-footer">
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>. Managed by students tracking grievances forever.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
+</footer>
+
+<script type="module">
+import { roast, fakeLoader } from "/app.js";
+window.trackGrievance = function () {
+  const stop = fakeLoader("Tracking grievance... (searching database... database dead... rebooting... dead again...)");
+  setTimeout(() => {
+    stop();
+    roast("Grievance status: 'We are looking into it' (forever). ETA: 'Soon.' Exact date: 'Soon after soon.'");
+    document.getElementById("trackMsg").innerHTML =
+      '<div class="roast-banner">Status: "Under Review" (since 2019). We are looking into it. We are not.</div>';
+  }, 2500);
+};
+</script>
+
+</body>
+</html>

@@ -1,47 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Objection — NTA</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Objection Window — NTA (National Timepass Agency)</title>
+  <meta name="description" content="NTA objection portal — where objections go to die." />
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
 <body>
-<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Objection Window | Where objections go to die</span></div>
-<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Objection Portal</p></div></header>
-<nav class="nta-nav">
-  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
-  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
-  <a href="answer-key.html">Answer Key</a><a href="objection.html" class="active">Objection</a><a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
-</nav>
-<div class="container">
-  <div class="card center-box">
-    <h2>📝 File Objection</h2>
-    <div class="roast-banner">Objection window open for 2 minutes. You were in the bathroom. Your fault.</div>
-    <div class="form-group"><label>Question Number</label><input id="qno" placeholder="e.g. 42"></div>
-    <div class="form-group"><label>Your Objection</label><textarea id="obj" rows="4" placeholder="Explain why NTA is wrong (they won't read it)"></textarea></div>
-    <button class="btn btn-danger" onclick="fileObjection()" style="width:100%">Submit Objection</button>
-    <div id="objMsg" style="margin-top:16px;"></div>
-  </div>
-  <div class="card">
-    <h2>📊 Objection Statistics</h2>
-    <table>
-      <tr><th>Objections Filed</th><td>12,00,000</td></tr>
-      <tr><th>Objections Read</th><td><span class="pill pill-red">0</span></td></tr>
-      <tr><th>Objections Accepted</th><td><span class="pill pill-red">0</span></td></tr>
-      <tr><th>Objections Ignored</th><td><span class="pill pill-green">12,00,000</span></td></tr>
-    </table>
-    <div class="roast-banner">We accept objections. We just don't act on them.</div>
+
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
   </div>
 </div>
-<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+
+<header class="nta-header">
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
+    <form class="nta-search" action="/documents">
+      <svg class="nta-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg>
+      <input class="nta-search__input" type="search" placeholder="Search notices, results, documents (or excuses)" />
+    </form>
+  </div>
+</header>
+
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login">Login</a></li>
+      <li><a class="nta-nav__link" href="/register">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection" aria-current="page">Objection</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="nta-ticker">
+  <span>🚨 Objection window open for 2 minutes. You were in the bathroom. Your fault. Objections received: 12 lakh. Read: 0. Accepted: 0. Ignored: 12 lakh. 🚨</span>
+</div>
+
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Objection</li></ol></nav>
+    <h1 class="nta-page-header__title">File Objection</h1>
+    <div class="nta-page-header__lede">Objection window: where objections go to die. Response time: never.</div>
+  </div>
+</header>
+
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">📝 Submit Your Objection</h2>
+      <div class="roast-banner">Objection window open for 2 minutes. You were in the bathroom. Your fault.</div>
+
+      <div class="form-group">
+        <label>Question Number</label>
+        <input id="qno" placeholder="e.g. 42 (the one NTA got wrong)" />
+      </div>
+      <div class="form-group">
+        <label>Your Objection</label>
+        <textarea id="obj" rows="4" placeholder="Explain why NTA is wrong (they won't read it)"></textarea>
+      </div>
+      <button class="nta-btn nta-btn--danger" onclick="fileObjection()" style="width:100%">Submit Objection</button>
+      <div id="objMsg" style="margin-top:16px;"></div>
+      <div class="roast-banner">Objection fee: ₹100 per question. Refund: LOL. If accepted: also LOL.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">📊 Objection Statistics (Official Parody)</h2>
+      <div class="nta-table-wrap">
+        <table class="nta-table">
+          <tbody>
+            <tr><th>Objections Filed</th><td>12,00,000</td></tr>
+            <tr><th>Objections Read</th><td><span class="pill pill-red">0</span></td></tr>
+            <tr><th>Objections Accepted</th><td><span class="pill pill-red">0</span></td></tr>
+            <tr><th>Objections Ignored</th><td><span class="pill pill-green">12,00,000</span></td></tr>
+            <tr><th>Average Response Time</th><td><span class="pill pill-gold">4 years (and counting)</span></td></tr>
+            <tr><th>Refund Given</th><td><span class="pill pill-red">LOL. No.</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="roast-red">We accept objections. We just don't act on them.</div>
+    </div>
+  </div>
+</main>
+
+<footer class="nta-footer">
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>. Managed by students whose objections are still unread.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
+</footer>
+
 <script type="module">
-import { roast, fakeLoader } from "./app.js";
-window.fileObjection=function(){
-  const stop=fakeLoader("Submitting objection... (sending to /dev/null)");
-  setTimeout(()=>{
+import { roast, fakeLoader } from "/app.js";
+window.fileObjection = function () {
+  const stop = fakeLoader("Submitting objection... (sending to /dev/null)");
+  setTimeout(() => {
     stop();
     roast("Objection submitted successfully. Status: 'We are looking into it' (forever).");
-    document.getElementById("objMsg").innerHTML='<div class="roast-banner">Objection received. It has been forwarded to the department of "We don\'t care."</div>';
-  },2000);
+    document.getElementById("objMsg").innerHTML =
+      '<div class="roast-banner">Objection received. It has been forwarded to the department of "We don\'t care."</div>';
+  }, 2000);
 };
 </script>
+
 </body>
 </html>

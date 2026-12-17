@@ -1,51 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Photo & Signature — NTA</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photo & Signature Upload — NTA (National Timepass Agency)</title>
+  <meta name="description" content="NTA photo upload — rejected 47 times minimum." />
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
 <body>
-<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Photo Upload | Rejected 47 times (minimum)</span></div>
-<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Photo & Signature Upload</p></div></header>
-<nav class="nta-nav">
-  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
-  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
-  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
-</nav>
-<div class="container">
-  <div class="card center-box">
-    <h2>📷 Upload Photo & Signature</h2>
-    <div class="roast-banner">Upload a photo. We'll reject it. Then reject the re-upload. Then reject the re-re-upload.</div>
-    <div class="form-group"><label>Photo (2x2 inch, white background, no glasses, no smile, no soul)</label><input type="file" id="photo"></div>
-    <div class="form-group"><label>Signature (black ink, white background, must look like you're crying)</label><input type="file" id="sig"></div>
-    <button class="btn" onclick="uploadPhoto()" style="width:100%">Upload</button>
-    <div id="photoMsg" style="margin-top:16px;"></div>
-  </div>
-  <div class="card">
-    <h2>📋 Photo Rejection Reasons (Official Parody)</h2>
-    <ul>
-      <li>Background not white enough (it was white)</li>
-      <li>Face not clear (it was a passport photo)</li>
-      <li>Signature too big (it was 2 cm)</li>
-      <li>Signature too small (it was 2 cm)</li>
-      <li>Photo too old (it was taken yesterday)</li>
-      <li>Photo too new (it was taken yesterday)</li>
-      <li>You blinked (you didn't)</li>
-      <li>NTA's mood (the real reason)</li>
-    </ul>
-    <div class="roast-banner">Your photo will be rejected 47 times. Then accepted. Then rejected again. Then accepted. Then exam cancelled.</div>
+
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
   </div>
 </div>
-<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+
+<header class="nta-header">
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
+  </div>
+</header>
+
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login">Login</a></li>
+      <li><a class="nta-nav__link" href="/register" aria-current="page">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="nta-ticker">
+  <span>🚨 Photo upload: rejected 47 times. Background not white (it was white). Face not clear (it was passport size). You blinked (you didn't). NTA's mood (the real reason). 🚨</span>
+</div>
+
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Photo & Signature</li></ol></nav>
+    <h1 class="nta-page-header__title">Photo & Signature Upload</h1>
+    <div class="nta-page-header__lede">Upload a photo. We'll reject it. Then reject the re-upload. Then reject the re-re-upload.</div>
+  </div>
+</header>
+
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">📷 Upload Photo & Signature</h2>
+      <div class="roast-banner">Your photo will be rejected 47 times. Then accepted. Then rejected again. Then accepted. Then exam cancelled.</div>
+
+      <div class="form-group">
+        <label>Photo (2x2 inch, white background, no glasses, no smile, no soul)</label>
+        <input type="file" id="photo" />
+      </div>
+      <div class="form-group">
+        <label>Signature (black ink, white background, must look like you're crying)</label>
+        <input type="file" id="sig" />
+      </div>
+      <button class="nta-btn nta-btn--primary" onclick="uploadPhoto()" style="width:100%">Upload</button>
+      <div id="photoMsg" style="margin-top:16px;"></div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">📋 Photo Rejection Reasons (Official Parody)</h2>
+      <ul style="padding-left:20px;">
+        <li>Background not white enough (it was white)</li>
+        <li>Face not clear (it was a passport photo)</li>
+        <li>Signature too big (it was 2 cm)</li>
+        <li>Signature too small (it was 2 cm)</li>
+        <li>Photo too old (it was taken yesterday)</li>
+        <li>Photo too new (it was taken yesterday)</li>
+        <li>You blinked (you didn't)</li>
+        <li>NTA's mood (the real reason)</li>
+      </ul>
+      <div class="roast-red">Your face is the problem. Literally. NTA said so.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">📊 Photo Upload Statistics</h2>
+      <div class="nta-grid nta-grid--4" style="margin-top:10px;">
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--red-700);">47</div><div class="nta-caption">Avg Rejections</div></div>
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--navy-800);">0</div><div class="nta-caption">Photos Accepted First Try</div></div>
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--amber-950);">∞</div><div class="nta-caption">"Background Not White" Excuses</div></div>
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--green-700);">100%</div><div class="nta-caption">Students Cried</div></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="nta-footer">
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>. Managed by students whose photos were rejected 47 times.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
+</footer>
+
 <script type="module">
-import { roast, fakeLoader } from "./app.js";
-window.uploadPhoto=function(){
-  const stop=fakeLoader("Uploading... (checking if your face is symmetric enough)");
-  setTimeout(()=>{
+import { roast, fakeLoader } from "/app.js";
+window.uploadPhoto = function () {
+  const stop = fakeLoader("Uploading... (checking if your face is symmetric enough)");
+  setTimeout(() => {
     stop();
     roast("Photo rejected. Reason: 'Background not white enough.' (It was white. NTA says: 'technical glitch.').");
-    document.getElementById("photoMsg").innerHTML='<div class="roast-banner">Error 422: Photo rejected. Please re-upload. And re-upload. And re-upload.</div>';
-  },2500);
+    document.getElementById("photoMsg").innerHTML =
+      '<div class="roast-banner">Error 422: Photo rejected. Please re-upload. And re-upload. And re-upload.</div>';
+  }, 2500);
 };
 </script>
+
 </body>
 </html>

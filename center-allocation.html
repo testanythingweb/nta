@@ -1,41 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Center Allocation — NTA</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Locate Your Centre — NTA (National Timepass Agency)</title>
+  <meta name="description" content="NTA center allocation — Delhi to Ladakh, 'standard center', 300 km away." />
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
 <body>
-<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Center Allocation | "Standard center" = 300 km away</span></div>
-<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Center Allocation Portal</p></div></header>
-<nav class="nta-nav">
-  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
-  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
-  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
-</nav>
-<div class="container">
-  <div class="card center-box">
-    <h2>📍 Your Exam Center</h2>
-    <div class="roast-banner">Center allocated! It's in a place you've never heard of. Good luck finding it.</div>
-    <table>
-      <tr><th>Your City</th><td>Delhi</td></tr>
-      <tr><th>Allocated Center</th><td><span class="pill pill-red">Ladakh (300 km away)</span></td></tr>
-      <tr><th>Travel Time</th><td>7 hours (if you leave now)</td></tr>
-      <tr><th>Nearest Hotel</th><td>None</td></tr>
-      <tr><th>Nearest Water</th><td>Bring your own</td></tr>
-    </table>
-    <div class="roast-banner">"Standard center," they said. Your standard is suffering.</div>
-  </div>
-  <div class="card">
-    <h2>🚗 Center Allocation Logic (Official Parody)</h2>
-    <ol>
-      <li>Find your city.</li>
-      <li>Find the farthest center from your city.</li>
-      <li>Allocate it.</li>
-      <li>Call it "standard."</li>
-      <li>Ignore complaints.</li>
-    </ol>
-    <div class="roast-banner">We don't allocate centers. We allocate adventures.</div>
+
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
   </div>
 </div>
-<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+
+<header class="nta-header">
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
+    <form class="nta-search" action="/documents">
+      <svg class="nta-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg>
+      <input class="nta-search__input" type="search" placeholder="Search notices, results, documents (or excuses)" />
+    </form>
+  </div>
+</header>
+
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login">Login</a></li>
+      <li><a class="nta-nav__link" href="/register">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+      <li><a class="nta-nav__link" href="/center-allocation" aria-current="page">Locate Centre</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="nta-ticker">
+  <span>🚨 Center allocated! It's in a place you've never heard of. 300 km away. Nearest hotel: None. Nearest water: Bring your own. "Standard center," they said. 🚨</span>
+</div>
+
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Locate Centre</li></ol></nav>
+    <h1 class="nta-page-header__title">Locate Your Exam Centre</h1>
+    <div class="nta-page-header__lede">"Standard center" = 300 km away. Good luck finding it.</div>
+  </div>
+</header>
+
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">📍 Your Allocated Centre</h2>
+      <div class="roast-banner">Center allocated! It's in a place you've never heard of. Good luck finding it.</div>
+      <div class="nta-table-wrap">
+        <table class="nta-table">
+          <tbody>
+            <tr><th>Your City</th><td>Delhi</td></tr>
+            <tr><th>Allocated Centre</th><td><span class="pill pill-red">Ladakh (300 km away)</span></td></tr>
+            <tr><th>Travel Time</th><td>7 hours (if you leave now)</td></tr>
+            <tr><th>Nearest Hotel</th><td>None</td></tr>
+            <tr><th>Nearest Water</th><td>Bring your own</td></tr>
+            <tr><th>Nearest Hope</th><td><span class="pill pill-red">Not found</span></td></tr>
+            <tr><th>NTA's Comment</th><td><em>"Standard center."</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="roast-red">"Standard center," they said. Your standard is suffering.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">🚗 Center Allocation Logic (Official Parody)</h2>
+      <ol style="padding-left:20px;">
+        <li>Find your city.</li>
+        <li>Find the farthest center from your city.</li>
+        <li>Allocate it.</li>
+        <li>Call it "standard."</li>
+        <li>Ignore complaints.</li>
+        <li>If you complain again, shift it 100 km further.</li>
+      </ol>
+      <div class="roast-banner">We don't allocate centers. We allocate adventures.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">📊 Center Allocation Statistics</h2>
+      <div class="nta-grid nta-grid--4" style="margin-top:10px;">
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--red-700);">300+</div><div class="nta-caption">Avg KM Away</div></div>
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--navy-800);">0</div><div class="nta-caption">Nearby Centers</div></div>
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--amber-950);">∞</div><div class="nta-caption">"Standard Center" Excuses</div></div>
+        <div class="nta-card" style="text-align:center;"><div style="font-size:28px;font-weight:800;color:var(--green-700);">100%</div><div class="nta-caption">Students Confused</div></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="nta-footer">
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>. Managed by students travelling 300 km to give exams.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>

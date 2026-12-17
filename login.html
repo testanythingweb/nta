@@ -1,104 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Login — NTA (National Timepass Agency)</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Candidate Login — NTA (National Timepass Agency)</title>
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
 
-<div class="gov-bar">
-  <span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span>
-  <span>Secure Login | 256-bit Encryption* (*except when server crashes)</span>
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
+  </div>
 </div>
 
 <header class="nta-header">
-  <div class="nta-logo">NTA</div>
-  <div class="nta-title">
-    <h1>National Timepass Agency</h1>
-    <p>Candidate Login Portal</p>
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
   </div>
 </header>
 
-<nav class="nta-nav">
-  <a href="index.html">Home</a>
-  <a href="login.html" class="active">Login</a>
-  <a href="register.html">Register</a>
-  <a href="dashboard.html">Dashboard</a>
-  <a href="admit-card.html">Admit Card</a>
-  <a href="result.html">Result</a>
-  <a href="answer-key.html">Answer Key</a>
-  <a href="objection.html">Objection</a>
-  <a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a>
-  <a href="faq.html">FAQ</a>
-  <a href="contact.html">Contact</a>
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+    <img src="/image/mygovt.png" alt="MyGov" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login" aria-current="page">Login</a></li>
+      <li><a class="nta-nav__link" href="/register">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
 </nav>
 
-<div class="ticker">
-  <span>🚨 Login portal is up. Except during exams. Except during results. Except during server glitches. So basically never.</span>
+<div class="nta-ticker">
+  <span>🚨 Login portal is up. Except during exams. Except during results. Except during server glitches. So basically never. 🚨</span>
 </div>
 
-<div class="container">
-  <div class="card center-box">
-    <h2>🔐 Candidate Login</h2>
-    <div class="roast-banner">Login works 99% of the time. The 1% is exam day.</div>
-
-    <form id="loginForm">
-      <div class="form-group">
-        <label>Application Number</label>
-        <input type="text" id="appNo" placeholder="e.g. NTA2026XXXXXX" required>
-      </div>
-
-      <div class="form-group">
-        <label>Password</label>
-        <input type="password" id="password" placeholder="••••••••" required>
-      </div>
-
-      <div class="form-group">
-        <label>Captcha (we know you'll fail it)</label>
-        <input type="text" id="captcha" placeholder="Type: NTA-IS-A-JOKE" required>
-      </div>
-
-      <button class="btn" type="submit" style="width:100%">Login</button>
-    </form>
-
-    <p style="margin-top:14px;font-size:13px;">
-      <a href="#">Forgot Password?</a> — <em>We forgot too. Since 2019.</em><br>
-      New user? <a href="register.html">Register here</a> (and regret later)
-    </p>
-
-    <div class="roast-banner">If login fails, don't worry. So does NTA. You're in good company.</div>
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Login</li></ol></nav>
+    <h1 class="nta-page-header__title">Candidate Login</h1>
+    <div class="nta-page-header__lede">Login works 99% of the time. The 1% is exam day.</div>
   </div>
+</header>
 
-  <div class="card">
-    <h2>📌 Login Instructions (Official Parody)</h2>
-    <ol>
-      <li>Enter your Application Number. (Which you don't have.)</li>
-      <li>Enter your password. (Which you forgot.)</li>
-      <li>Type the captcha. (Which is impossible.)</li>
-      <li>Click Login. (Which won't work.)</li>
-      <li>Refresh 500 times. (Which won't help.)</li>
-      <li>Complain on Twitter. (Which will get you blocked.)</li>
-    </ol>
-    <div class="roast-banner">Our login portal is transparently useless. Just like us.</div>
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">🔐 Login to NTA Portal</h2>
+      <div class="roast-banner">If login fails, don't worry. So does NTA. You're in good company.</div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Application Number</label>
+          <input id="appNo" placeholder="e.g. NTA2026XXXXXX" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input id="password" type="password" placeholder="••••••••" required />
+        </div>
+        <div class="form-group">
+          <label>Captcha (we know you'll fail it)</label>
+          <input id="captcha" placeholder="Type: NTA-IS-A-JOKE" required />
+        </div>
+        <button class="nta-btn nta-btn--primary" type="submit" style="width:100%">Login</button>
+      </form>
+
+      <p style="margin-top:14px;font-size:13px;">
+        <a href="#">Forgot Password?</a> — <em>We forgot too. Since 2019.</em><br>
+        New user? <a href="/register">Register here</a> (and regret later)
+      </p>
+      <div class="roast-banner">Your application number is somewhere in your email. So is your password. And your hope. All lost.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;max-width:580px;margin-left:auto;margin-right:auto;">
+      <h3 class="nta-heading-m">Login Instructions (Official Parody)</h3>
+      <ol style="padding-left:20px;">
+        <li>Enter Application Number. (Which you don't have.)</li>
+        <li>Enter Password. (Which you forgot.)</li>
+        <li>Type Captcha. (Which is impossible.)</li>
+        <li>Click Login. (Which won't work.)</li>
+        <li>Refresh 500 times. (Which won't help.)</li>
+        <li>Complain on Twitter. (Which gets you blocked.)</li>
+        <li>Call helpline. (Which is busy.)</li>
+        <li>Cry. (That works. NTA recommends it.)</li>
+      </ol>
+    </div>
   </div>
-</div>
+</main>
 
 <footer class="nta-footer">
-  <p>© 2026 NTA — <strong>No Trust Anymore</strong> | National Trauma Agency</p>
-  <p>Made with 💔 by students still waiting for results, admit cards, answer keys, and will to live.</p>
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
 </footer>
 
 <script type="module">
-import { auth } from "./firebase.js";
+import { auth } from "/firebase.js";
 import { signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
-import { roast, fakeLoader } from "./app.js";
+import { roast, fakeLoader } from "/app.js";
 
 document.getElementById("loginForm").addEventListener("submit", async (e) => {
   e.preventDefault();
-
   const appNo = document.getElementById("appNo").value.trim();
   const pass = document.getElementById("password").value;
   const cap = document.getElementById("captcha").value.trim();
@@ -115,7 +158,7 @@ document.getElementById("loginForm").addEventListener("submit", async (e) => {
     await signInWithEmailAndPassword(auth, email, pass);
     stop();
     roast("Login successful! Now prepare for disappointment in the dashboard.");
-    setTimeout(() => location.href = "dashboard.html", 1200);
+    setTimeout(() => location.href = "/dashboard", 1200);
   } catch (err) {
     stop();
     roast("Login failed. Reason: " + err.code + ". NTA says: 'technical glitch.'");

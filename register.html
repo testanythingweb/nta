@@ -1,52 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Register — NTA</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Candidate Registration — NTA (National Timepass Agency)</title>
+  <meta name="description" content="NTA candidate registration — register in 2 minutes, regret for 2 years." />
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
 <body>
-<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Registration | Terms apply (which you won't read)</span></div>
-<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>New Candidate Registration</p></div></header>
-<nav class="nta-nav">
-  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html" class="active">Register</a>
-  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html">Result</a>
-  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
-</nav>
-<div class="container">
-  <div class="card center-box">
-    <h2>📝 New Registration</h2>
-    <div class="roast-banner">Register in 2 minutes. Get disappointed for 2 years.</div>
-    <form id="regForm">
-      <div class="form-group"><label>Full Name</label><input id="name" required></div>
-      <div class="form-group"><label>Email</label><input id="email" type="email" required></div>
-      <div class="form-group"><label>Password</label><input id="password" type="password" required></div>
-      <div class="form-group"><label>Select Exam</label><select id="exam">
-        <option>JEE Main (Postponed)</option><option>NEET (Date: "Soon")</option>
-        <option>CUET (Coming soon since 2021)</option><option>UGC NET (Every month, LOL)</option>
-      </select></div>
-      <div class="form-group"><label><input type="checkbox" id="terms" required> I accept all terms and conditions (which I have not read, and which NTA can change anytime).</label></div>
-      <button class="btn btn-gold" type="submit" style="width:100%">Register</button>
-    </form>
-    <div class="roast-banner">By registering, you agree that your exam may be postponed, cancelled, or replaced with a "technical glitch." No refunds of time or sanity.</div>
+
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
   </div>
 </div>
-<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+
+<header class="nta-header">
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
+    <form class="nta-search" action="/documents">
+      <svg class="nta-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg>
+      <input class="nta-search__input" type="search" placeholder="Search notices, results, documents (or excuses)" />
+    </form>
+  </div>
+</header>
+
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+    <img src="/image/mygovt.png" alt="MyGov" />
+    <img src="/image/datagov_logo.png" alt="Data.gov.in" />
+    <img src="/image/swayam_logo.png" alt="SWAYAM" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login">Login</a></li>
+      <li><a class="nta-nav__link" href="/register" aria-current="page">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="nta-ticker">
+  <span>🚨 Register in 2 minutes. Get disappointed for 2 years. Photo rejected 47 times — minimum. ₹1,400 fee, ₹0 refund. "Soon" = 4 years. 🚨</span>
+</div>
+
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Register</li></ol></nav>
+    <h1 class="nta-page-header__title">New Candidate Registration</h1>
+    <div class="nta-page-header__lede">Register in 2 minutes. Get disappointed for 2 years. Terms apply — which you won't read.</div>
+  </div>
+</header>
+
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">📝 Create Your NTA Account</h2>
+      <div class="roast-banner">Your registration is free* (*exam fee ₹1,400 + emotional damage fee ₹100 not included).</div>
+
+      <form id="regForm">
+        <div class="form-group">
+          <label>Full Name (as per Aadhaar, PAN, birth certificate, and NTA's mood)</label>
+          <input id="name" placeholder="e.g. Future Unemployed" required />
+        </div>
+        <div class="form-group">
+          <label>Email (which will never receive your admit card)</label>
+          <input id="email" type="email" placeholder="you@regret.com" required />
+        </div>
+        <div class="form-group">
+          <label>Password (must be 8+ chars, 1 symbol, 1 emotion, 1 prayer)</label>
+          <input id="password" type="password" placeholder="••••••••" required />
+        </div>
+        <div class="form-group">
+          <label>Select Exam (all dates subject to mood swings)</label>
+          <select id="exam">
+            <option>JEE Main (Postponed — check website)</option>
+            <option>NEET (UG) (Date: "Soon")</option>
+            <option>CUET (UG) (Coming soon since 2021)</option>
+            <option>UGC-NET (Every month, LOL)</option>
+            <option>CSIR-UGC NET (Science • Soon)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label><input type="checkbox" id="terms" required /> I accept all terms and conditions (which I have not read, and which NTA can change anytime, including the exam itself).</label>
+        </div>
+        <button class="nta-btn nta-btn--primary" type="submit" style="width:100%">Register (and regret later)</button>
+      </form>
+
+      <div class="roast-banner">By registering, you agree that your exam may be postponed, cancelled, or replaced with a "technical glitch." No refunds of time or sanity.</div>
+      <div class="roast-red">Already registered? <a href="/login">Login here</a> — same pain, faster.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;max-width:580px;margin-left:auto;margin-right:auto;">
+      <h3 class="nta-heading-m">Why Register? (Official Parody)</h3>
+      <ul style="padding-left:20px;">
+        <li>Get an Application Number you'll lose in 2 days.</li>
+        <li>Pay ₹1,400 for an exam that may not happen.</li>
+        <li>Upload a photo that will be rejected 47 times.</li>
+        <li>Get a center 300 km away. "Standard center."</li>
+        <li>Wait for a result "coming soon" since 2019.</li>
+        <li>Join 50 lakh students in the NTA trauma club.</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="nta-footer">
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+        <img src="/image/rti_logo.png" alt="RTI" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>. Managed by students still waiting for results.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
+</footer>
+
 <script type="module">
-import { auth } from "./firebase.js";
+import { auth } from "/firebase.js";
 import { createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
-import { roast, fakeLoader } from "./app.js";
-document.getElementById("regForm").addEventListener("submit", async (e)=>{
+import { roast, fakeLoader } from "/app.js";
+
+document.getElementById("regForm").addEventListener("submit", async (e) => {
   e.preventDefault();
-  const email=document.getElementById("email").value.trim();
-  const pass=document.getElementById("password").value;
-  const stop=fakeLoader("Registering... (your future disappointment is being prepared)");
-  try{
-    await createUserWithEmailAndPassword(auth,email,pass);
-    stop(); roast("Registered! Check your email (which will never arrive).");
-    setTimeout(()=>location.href="login.html",1500);
-  }catch(err){
-    stop(); roast("Registration failed: "+err.code+". NTA says: 'try again after 4 years.'");
+  const email = document.getElementById("email").value.trim();
+  const pass = document.getElementById("password").value;
+  const stop = fakeLoader("Registering... (your future disappointment is being prepared)");
+  try {
+    await createUserWithEmailAndPassword(auth, email, pass);
+    stop();
+    roast("Registered! Check your email (which will never arrive).");
+    setTimeout(() => location.href = "/login", 1500);
+  } catch (err) {
+    stop();
+    roast("Registration failed: " + err.code + ". NTA says: 'try again after 4 years.'");
   }
 });
 </script>
+
 </body>
 </html>

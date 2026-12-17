@@ -1,47 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Result — NTA</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Result Portal — NTA (National Timepass Agency)</title>
+  <meta name="description" content="NTA result portal — result coming soon since 2019." />
+  <meta name="theme-color" content="#132A43" />
+  <link rel="icon" href="/image/nta.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
 <body>
-<div class="gov-bar"><span>🇮🇳 Government of India (Parody) | Ministry of Emotional Damage</span><span>Result Portal | Status: Soon™</span></div>
-<header class="nta-header"><div class="nta-logo">NTA</div><div class="nta-title"><h1>National Timepass Agency</h1><p>Result Declaration Portal</p></div></header>
-<nav class="nta-nav">
-  <a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a>
-  <a href="dashboard.html">Dashboard</a><a href="admit-card.html">Admit Card</a><a href="result.html" class="active">Result</a>
-  <a href="answer-key.html">Answer Key</a><a href="objection.html">Objection</a><a href="exam-schedule.html">Schedule</a>
-  <a href="syllabus.html">Syllabus</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
-</nav>
-<div class="container">
-  <div class="card center-box">
-    <h2>📊 Check Result</h2>
-    <div class="roast-banner">Result coming soon. "Soon" = 4 years.</div>
-    <div class="form-group"><label>Application Number</label><input id="resApp" placeholder="NTA2026XXXXXX"></div>
-    <button class="btn btn-gold" onclick="checkResult()" style="width:100%">Check Result</button>
-    <div id="resMsg" style="margin-top:16px;"></div>
-  </div>
-  <div class="card">
-    <h2>📈 Result Statistics (Official Parody)</h2>
-    <table>
-      <tr><th>Metric</th><th>Value</th></tr>
-      <tr><td>Results declared on time</td><td><span class="pill pill-red">0%</span></td></tr>
-      <tr><td>Students satisfied</td><td><span class="pill pill-red">0.0001%</span></td></tr>
-      <tr><td>Answer keys revised</td><td><span class="pill pill-gold">More than questions</span></td></tr>
-      <tr><td>"Technical glitch" mentions</td><td><span class="pill pill-blue">∞</span></td></tr>
-    </table>
-    <div class="roast-banner">We don't declare results. We declare excuses.</div>
+
+<div class="nta-gov-bar">
+  <div class="nta-container nta-gov-bar__inner">
+    <p><span class="nta-gov-bar__country">IN</span> <span lang="hi">भारत सरकार</span> · <span>Government of India (Parody)</span></p>
+    <div class="nta-gov-bar__links">
+      <a class="nta-gov-bar__link" href="/register">Register</a>
+      <a class="nta-gov-bar__link" href="/login">Login</a>
+      <a class="nta-gov-bar__link" href="https://nta.ac.in" target="_blank" rel="noopener">Visit old website</a>
+    </div>
   </div>
 </div>
-<footer class="nta-footer"><p>© 2026 NTA — No Trust Anymore | National Trauma Agency</p></footer>
+
+<header class="nta-header">
+  <div class="nta-container nta-header__inner">
+    <a class="nta-brand" href="/">
+      <img class="nta-brand__logo" src="/image/nta.png" alt="NTA Logo" />
+      <span class="nta-brand__text">
+        <span class="nta-brand__hindi" lang="hi">राष्ट्रीय परीक्षा एजेंसी</span>
+        <span class="nta-brand__name" lang="en">National Testing Agency</span>
+        <span class="nta-brand__tagline" lang="en">Excellence in Assessment* (*terms apply)</span>
+      </span>
+    </a>
+    <form class="nta-search" action="/documents">
+      <svg class="nta-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg>
+      <input class="nta-search__input" type="search" placeholder="Search notices, results, documents (or excuses)" />
+    </form>
+  </div>
+</header>
+
+<div class="nta-partner-strip">
+  <div class="nta-container nta-partner-strip__inner">
+    <img src="/image/moe1.png" alt="MoE" />
+    <img src="/image/india.png" alt="India" />
+    <img src="/image/digitalindia.png" alt="Digital India" />
+    <img src="/image/rti_logo.png" alt="RTI" />
+  </div>
+</div>
+
+<nav class="nta-nav" aria-label="Main">
+  <div class="nta-container">
+    <ul class="nta-nav__list">
+      <li><a class="nta-nav__link" href="/">Home</a></li>
+      <li><a class="nta-nav__link" href="/exams">Exams</a></li>
+      <li><a class="nta-nav__link" href="/notices">Notices</a></li>
+      <li><a class="nta-nav__link" href="/prepare">Resources</a></li>
+      <li><a class="nta-nav__link" href="/downloads">Downloads</a></li>
+      <li><a class="nta-nav__link" href="/help">Help</a></li>
+      <li><a class="nta-nav__link" href="/login">Login</a></li>
+      <li><a class="nta-nav__link" href="/register">Register</a></li>
+      <li><a class="nta-nav__link" href="/dashboard">Dashboard</a></li>
+      <li><a class="nta-nav__link" href="/admit-card">Admit Card</a></li>
+      <li><a class="nta-nav__link" href="/result" aria-current="page">Result</a></li>
+      <li><a class="nta-nav__link" href="/answer-key">Answer Key</a></li>
+      <li><a class="nta-nav__link" href="/objection">Objection</a></li>
+      <li><a class="nta-nav__link" href="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="nta-ticker">
+  <span>🚨 Result coming soon. "Soon" = 4 years. Answer key revised 47 times. Percentile calculation: "technical glitch." Toppers: myth. 🚨</span>
+</div>
+
+<header class="nta-page-header">
+  <div class="nta-container">
+    <nav class="nta-breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Result</li></ol></nav>
+    <h1 class="nta-page-header__title">Result Declaration Portal</h1>
+    <div class="nta-page-header__lede">Result coming soon. "Soon" = 4 years. Exact date: "Soon after soon."</div>
+  </div>
+</header>
+
+<main class="nta-band">
+  <div class="nta-container">
+    <div class="nta-card center-box">
+      <h2 class="nta-heading-l">📊 Check Result</h2>
+      <div class="roast-banner">We don't declare results. We declare excuses.</div>
+
+      <div class="form-group">
+        <label>Application Number</label>
+        <input id="resApp" placeholder="NTA2026XXXXXX" />
+      </div>
+      <button class="nta-btn nta-btn--primary" onclick="checkResult()" style="width:100%">Check Result</button>
+      <div id="resMsg" style="margin-top:16px;"></div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">📈 Result Statistics (Official Parody)</h2>
+      <div class="nta-table-wrap">
+        <table class="nta-table">
+          <tbody>
+            <tr><th>Results declared on time</th><td><span class="pill pill-red">0%</span></td></tr>
+            <tr><th>Students satisfied</th><td><span class="pill pill-red">0.0001%</span></td></tr>
+            <tr><th>Answer keys revised</th><td><span class="pill pill-gold">More than questions</span></td></tr>
+            <tr><th>"Technical glitch" mentions</th><td><span class="pill pill-green">∞</span></td></tr>
+            <tr><th>Toppers who trusted NTA</th><td><span class="pill pill-red">0</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="roast-banner">Your result is coming soon. Your sanity? Already gone.</div>
+    </div>
+
+    <div class="nta-card" style="margin-top:20px;">
+      <h2 class="nta-heading-l">🔔 Result Day Timeline (Official Parody)</h2>
+      <div class="nta-table-wrap">
+        <table class="nta-table">
+          <thead><tr><th>Time</th><th>Event</th></tr></thead>
+          <tbody>
+            <tr><td>10:00 AM</td><td>"Result coming soon"</td></tr>
+            <tr><td>11:00 AM</td><td>"Result coming soon"</td></tr>
+            <tr><td>12:00 PM</td><td>Server crashes</td></tr>
+            <tr><td>1:00 PM</td><td>"Technical glitch"</td></tr>
+            <tr><td>2:00 PM</td><td>Website down</td></tr>
+            <tr><td>3:00 PM</td><td>Result declared. You can't login.</td></tr>
+            <tr><td>4:00 PM</td><td>Result revised. Answer key changed.</td></tr>
+            <tr><td>5:00 PM</td><td>"We are looking into it."</td></tr>
+            <tr><td>6:00 PM</td><td>You give up. NTA wins.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="nta-footer">
+  <div class="nta-container">
+    <div class="nta-footer__bottom">
+      <div class="nta-footer__logos">
+        <img src="/image/moe1.png" alt="MoE" />
+        <img src="/image/india.png" alt="India" />
+        <img src="/image/digitalindia.png" alt="Digital India" />
+        <img src="/image/rti_logo.png" alt="RTI" />
+      </div>
+      <p>© 2026 National Testing Agency (Parody) — <strong>No Trust Anymore</strong>. Managed by students still waiting for results.</p>
+      <ul class="nta-footer__std"><li>WCAG 2.1 AA</li><li>GIGW 3.0</li></ul>
+    </div>
+  </div>
+</footer>
+
 <script type="module">
-import { roast, fakeLoader } from "./app.js";
-window.checkResult=function(){
-  const stop=fakeLoader("Fetching result... (checking server... server dead... rebooting... dead again...)");
-  setTimeout(()=>{
+import { roast, fakeLoader } from "/app.js";
+window.checkResult = function () {
+  const stop = fakeLoader("Fetching result... (checking server... server dead... rebooting... dead again...)");
+  setTimeout(() => {
     stop();
     roast("Result not found. Reason: 'Coming soon.' ETA: 'Soon.' Exact date: 'Soon after soon.'");
-    document.getElementById("resMsg").innerHTML='<div class="roast-banner">Error 404: Result Not Found. Your sanity? Also not found.</div>';
-  },3000);
+    document.getElementById("resMsg").innerHTML =
+      '<div class="roast-banner">Error 404: Result Not Found. Your sanity? Also not found.</div>';
+  }, 3000);
 };
 </script>
+
 </body>
 </html>
